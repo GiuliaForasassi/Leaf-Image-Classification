@@ -26,7 +26,7 @@
 
 ---
 
-## Abstract
+## 📝 Abstract
 
 This project investigates **deep learning techniques for plant species classification**, exploring different neural network architectures and training strategies to improve classification performance and generalization.
 
@@ -40,7 +40,7 @@ Experimental results demonstrate the effectiveness of transfer learning and ense
 
 ---
 
-## Dataset
+## 🌿 Dataset & Preprocessing
 
 The dataset consists of **3,542 RGB plant images**, divided into **8 classes**.
 
@@ -70,7 +70,7 @@ To improve training robustness and mitigate class imbalance, the following strat
 
 ---
 
-## Methodology
+## 🧠 Methodology
 
 ### 1. Base CNN
 
@@ -107,7 +107,22 @@ The best-performing ensemble included:
 
 ---
 
-## Experimental Results
+## ⚙️ Training Setup
+
+Training was carried out on **Google Colab**.
+
+| Parameter | Value |
+| :--- | :--- |
+| Loss function | Cross-Entropy |
+| Epochs | 100–200 |
+| Batch sizes | 32 / 256 |
+| Early stopping patience | 20 |
+| Optimizer | Adam |
+| Learning rate | Default or Exponential Decay |
+
+---
+
+## 📊 Experimental Results
 
 | Model | Accuracy |
 | :--- | ---: |
@@ -125,22 +140,7 @@ The results show that **transfer learning and ensemble methods** significantly i
 
 ---
 
-## Training Setup
-
-Training was carried out on **Google Colab**.
-
-| Parameter | Value |
-| :--- | :--- |
-| Loss function | Cross-Entropy |
-| Epochs | 100–200 |
-| Batch sizes | 32 / 256 |
-| Early stopping patience | 20 |
-| Optimizer | Adam |
-| Learning rate | Default or Exponential Decay |
-
----
-
-## Repository Structure
+## 📁 Repository Structure
 
 | File | Description |
 | :--- | :--- |
@@ -151,7 +151,7 @@ Training was carried out on **Google Colab**.
 
 ---
 
-## Project Report
+## 📄 Project Report
 
 For a more detailed explanation of the methodology, experiments, and results, see the full report:
 
@@ -163,7 +163,7 @@ For a more detailed explanation of the methodology, experiments, and results, se
 
 ---
 
-## Contributors
+## 👥 Contributors
 
 - [Giulia Forasassi](https://github.com/GiuliaForasassi)
 - Manuel Montecalvo
