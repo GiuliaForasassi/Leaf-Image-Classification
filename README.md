@@ -15,6 +15,15 @@
   <img src="https://img.shields.io/badge/Jupyter-2F5D50?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
 </p>
 
+<table align="center">
+  <tr>
+    <td align="center"><h2>3,542</h2>Images</td>
+    <td align="center"><h2>8</h2>Plant Species</td>
+    <td align="center"><h2>94.02%</h2>Local Test Accuracy</td>
+  </tr>
+</table>
+
+
 ---
 
 ## Abstract
