@@ -40,33 +40,60 @@ Experimental results demonstrate the effectiveness of transfer learning and ense
 
 ---
 
+
 ## 🌿 Dataset & Preprocessing
 
-The dataset consists of **3,542 RGB plant images**, divided into **8 classes**.
+The dataset consists of **3,542 RGB plant images**, distributed across eight different plant species with an imbalanced class distribution.
 
-| Property | Value |
-| :--- | :--- |
-| Number of images | 3,542 |
-| Number of classes | 8 |
-| Resolution | 96 × 96 |
-| Format | JPEG |
-| Train / Validation split | 85% / 15% |
+<table>
+  <tr>
+    <td>
+      <table>
+        <tr><th>Property</th><th>Value</th></tr>
+        <tr><td>Number of images</td><td>3,542</td></tr>
+        <tr><td>Number of classes</td><td>8</td></tr>
+        <tr><td>Resolution</td><td>96 × 96 px</td></tr>
+        <tr><td>Format</td><td>JPEG</td></tr>
+        <tr><td>Train / Validation split</td><td>85% / 15%</td></tr>
+      </table>
+    </td>
+    <td align="center">
+      <img src="./assets/dataset_sample.png" width="200" alt="Dataset sample" />
+      <br />
+      <em>Sample image from the dataset</em>
+    </td>
+  </tr>
+</table>
 
-### Data Preparation
+### Class Imbalance Handling
 
-To improve training robustness and mitigate class imbalance, the following strategies were adopted:
+To address the imbalanced class distribution, two alternative strategies were investigated:
 
-- **Oversampling**
-- **Class weighting**
-- **Data augmentation**
+- **Oversampling** — duplication of minority-class samples to balance the dataset.
+- **Class Weighting** — adjustment of class-specific loss weights to increase the importance of underrepresented classes.
 
-### Data Augmentation Techniques
+<p align="center">
+  <img src="./assets/class_distribution.png" width="500" alt="Class distribution" />
+  <br />
+  <em>Class distribution before balancing</em>
+</p>
 
-- Rotation
-- Zoom
+### Data Augmentation
+
+To improve model generalization and reduce overfitting, random image transformations were applied using Keras' **ImageDataGenerator**:
+
+- Random rotation and zoom
 - Horizontal and vertical flipping
 - Horizontal and vertical shifting
 - Shearing
+
+<p align="center">
+  <img src="./assets/data_augmentation.png" width="500" alt="Data augmentation examples" />
+  <br />
+  <em>Examples of image transformations</em>
+</p>
+
+---
 
 ---
 
