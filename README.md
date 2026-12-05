@@ -45,9 +45,9 @@ Experimental results demonstrate the effectiveness of transfer learning and ense
 
 The dataset consists of **3,542 RGB plant images**, distributed across eight different plant species with an imbalanced class distribution.
 
-<table>
+<table width="100%">
   <tr>
-    <td>
+    <td width="30%">
       <table>
         <tr><th>Property</th><th>Value</th></tr>
         <tr><td>Number of images</td><td>3,542</td></tr>
@@ -57,8 +57,8 @@ The dataset consists of **3,542 RGB plant images**, distributed across eight dif
         <tr><td>Train / Validation split</td><td>85% / 15%</td></tr>
       </table>
     </td>
-    <td align="center" width="65%">
-      <img src="./assets/dataset_sample.png" width="450" alt="Plant species sample" />
+    <td align="center" width="70%">
+      <img src="./assets/dataset_sample.png" width="650" alt="Plant species sample" />
       <br />
       <em>Samples from the eight plant species</em>
     </td>
