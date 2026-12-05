@@ -1,2 +1,160 @@
-# Leaf-Image-Classification
-Artificial Neural Network and Deep Learning - 1 Challenge 2022
+<p align="center">
+  <img src="./assets/leaf_header.png" width="100%" alt="Leaf Image Classification Header" />
+</p>
+
+<h1 align="center">Leaf Image Classification</h1>
+<p align="center">
+  <i>Artificial Neural Networks and Deep Learning · Politecnico di Milano</i>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-2F5D50?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/TensorFlow-2F5D50?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow" />
+  <img src="https://img.shields.io/badge/Keras-2F5D50?style=for-the-badge&logo=keras&logoColor=white" alt="Keras" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-2F5D50?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
+  <img src="https://img.shields.io/badge/Jupyter-2F5D50?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
+</p>
+
+---
+
+## Abstract
+
+This project addresses the task of **plant species classification** using **deep learning** techniques.  
+The objective is to classify plant images into **eight different species** by exploring multiple approaches, including:
+
+- **Custom Convolutional Neural Networks**
+- **Transfer Learning and Fine-tuning**
+- **Ensemble Learning**
+
+The best performance was achieved through an ensemble strategy, reaching **94.02% accuracy** on local test data.
+
+---
+
+## Dataset
+
+The dataset consists of **3,542 RGB plant images**, divided into **8 classes**.
+
+| Property | Value |
+| :--- | :--- |
+| Number of images | 3,542 |
+| Number of classes | 8 |
+| Resolution | 96 × 96 |
+| Format | JPEG |
+| Train / Validation split | 85% / 15% |
+
+### Data Preparation
+
+To improve training robustness and mitigate class imbalance, the following strategies were adopted:
+
+- **Oversampling**
+- **Class weighting**
+- **Data augmentation**
+
+### Data Augmentation Techniques
+
+- Rotation
+- Zoom
+- Horizontal and vertical flipping
+- Horizontal and vertical shifting
+- Shearing
+
+---
+
+## Methodology
+
+### 1. Base CNN
+
+A custom **14-layer CNN** was implemented as a baseline model, composed of:
+
+- Convolutional layers with ReLU activation
+- MaxPooling layers
+- Dense layers
+- Dropout regularization
+- Softmax output layer
+
+### 2. Transfer Learning & Fine-tuning
+
+To improve generalization performance, several **ImageNet-pretrained architectures** were tested:
+
+- DenseNet201
+- ResNet152V2
+- EfficientNetB5
+- EfficientNetB7
+- EfficientNetV2S
+- EfficientNetV2B3
+
+The classification heads were replaced with custom MLP layers, and fine-tuning was performed by freezing lower layers and training higher ones on the plant dataset.
+
+### 3. Ensemble Learning
+
+The final approach combines the predictions of multiple fine-tuned models through **prediction averaging**.
+
+The best-performing ensemble included:
+
+- ResNet152V2
+- EfficientNetV2S
+- EfficientNetV2B3
+
+---
+
+## Experimental Results
+
+| Model | Accuracy |
+| :--- | ---: |
+| DenseNet201 | 90.47% |
+| ResNet152V2 | 92.52% |
+| EfficientNetB5 | 91.03% |
+| EfficientNetB7 | 93.27% |
+| EfficientNetV2S | 92.52% |
+| EfficientNetV2B3 | 92.90% |
+| Ensemble (2 + 5 + 6) | **94.02%** |
+| Ensemble (1 + 2 + 6) | 93.83% |
+| Ensemble (3 + 5 + 6) | 92.54% |
+
+The results show that **transfer learning and ensemble methods** significantly improve classification accuracy over the baseline approach.
+
+---
+
+## Training Setup
+
+Training was carried out on **Google Colab**.
+
+| Parameter | Value |
+| :--- | :--- |
+| Loss function | Cross-Entropy |
+| Epochs | 100–200 |
+| Batch sizes | 32 / 256 |
+| Early stopping patience | 20 |
+| Optimizer | Adam |
+| Learning rate | Default or Exponential Decay |
+
+---
+
+## Repository Structure
+
+| File | Description |
+| :--- | :--- |
+| [Ensamble.ipynb](./Ensamble.ipynb) | Notebook for ensemble experiments |
+| [MTL.ipynb](./MTL.ipynb) | Notebook containing model training and experimentation |
+| [First_Challenge.pdf](./First_Challenge.pdf) | Full project report |
+| README.md | Project documentation |
+
+---
+
+## Project Report
+
+For a more detailed explanation of the methodology, experiments, and results, see the full report:
+
+<p align="center">
+  <a href="./First_Challenge.pdf">
+    <img src="https://img.shields.io/badge/Read%20Full%20Report-5C8D76?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Read Full Report" />
+  </a>
+</p>
+
+---
+
+## Contributors
+
+- [Giulia Forasassi](https://github.com/GiuliaForasassi)
+- Manuel Montecalvo
+- Diego Martin
