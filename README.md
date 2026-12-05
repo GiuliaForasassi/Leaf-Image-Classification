@@ -95,8 +95,6 @@ To improve model generalization and reduce overfitting, random image transformat
 
 ---
 
----
-
 ## 🧠 Methodology
 
 ### 1. Base CNN
@@ -151,19 +149,21 @@ Training was carried out on **Google Colab**.
 
 ## 📊 Experimental Results
 
-| Model | Accuracy |
-| :--- | ---: |
-| DenseNet201 | 90.47% |
-| ResNet152V2 | 92.52% |
-| EfficientNetB5 | 91.03% |
-| EfficientNetB7 | 93.27% |
-| EfficientNetV2S | 92.52% |
-| EfficientNetV2B3 | 92.90% |
-| Ensemble (2 + 5 + 6) | **94.02%** |
-| Ensemble (1 + 2 + 6) | 93.83% |
-| Ensemble (3 + 5 + 6) | 92.54% |
+The performance of the different architectures was evaluated in terms of **classification accuracy on local test data**.
 
-The results show that **transfer learning and ensemble methods** significantly improve classification accuracy over the baseline approach.
+<table align="center">
+  <tr>
+    <td align="center"><h2>93.27%</h2>Best Single Model</td>
+    <td align="center"><h2>94.02%</h2>Best Ensemble</td>
+    <td align="center"><h2>+0.75 pp</h2>Accuracy Improvement</td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="./assets/model_comparison.png" width="750" alt="Model performance comparison" />
+</p>
+
+The best-performing ensemble achieved **94.02% local test accuracy**, outperforming the best individual model by **0.75 percentage points**.
 
 ---
 
