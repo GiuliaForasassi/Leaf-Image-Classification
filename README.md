@@ -23,7 +23,6 @@
   </tr>
 </table>
 
-
 ---
 
 ## 📝 Abstract
@@ -39,7 +38,6 @@ Three main approaches were investigated:
 Experimental results demonstrate the effectiveness of transfer learning and ensemble methods, achieving a best local test accuracy of **94.02%**.
 
 ---
-
 
 ## 🌿 Dataset & Preprocessing
 
@@ -169,12 +167,11 @@ The best-performing ensemble achieved **94.02% local test accuracy**, outperform
 
 ## 📁 Repository Structure
 
-| File | Description |
-| :--- | :--- |
-| [Ensamble.ipynb](./Ensamble.ipynb) | Notebook for ensemble experiments |
-| [MTL.ipynb](./MTL.ipynb) | Notebook containing model training and experimentation |
-| [First_Challenge.pdf](./First_Challenge.pdf) | Full project report |
-| README.md | Project documentation |
+- 📂 [assets/](./assets/) — Figures and visual resources.
+- 📓 [Ensamble.ipynb](./Ensamble.ipynb) — Ensemble learning experiments.
+- 📓 [MTL.ipynb](./MTL.ipynb) — Model training and fine-tuning.
+- 📄 [First_Challenge.pdf](./First_Challenge.pdf) — Technical project report.
+- 📝 [README.md](./README.md) — Project documentation.
 
 ---
 
