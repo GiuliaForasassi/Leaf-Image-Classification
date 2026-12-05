@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/leaf_header.png" width="100%" alt="Leaf Image Classification Header" />
+  <img src="./assets/leaf_header2.png" width="100%" alt="Leaf Image Classification Header" />
 </p>
 
 <h1 align="center">Leaf Image Classification</h1>
