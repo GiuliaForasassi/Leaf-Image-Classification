@@ -28,14 +28,15 @@
 
 ## Abstract
 
-This project addresses the task of **plant species classification** using **deep learning** techniques.  
-The objective is to classify plant images into **eight different species** by exploring multiple approaches, including:
+This project investigates **deep learning techniques for plant species classification**, exploring different neural network architectures and training strategies to improve classification performance and generalization.
 
-- **Custom Convolutional Neural Networks**
-- **Transfer Learning and Fine-tuning**
-- **Ensemble Learning**
+Three main approaches were investigated:
 
-The best performance was achieved through an ensemble strategy, reaching **94.02% accuracy** on local test data.
+- **Convolutional Neural Networks (CNNs)** — custom architecture developed as a baseline.
+- **Transfer Learning & Fine-tuning** — adaptation of ImageNet-pretrained architectures, including EfficientNet, ResNet, and DenseNet.
+- **Ensemble Learning** — a combination of multiple fine-tuned models through prediction averaging.
+
+Experimental results demonstrate the effectiveness of transfer learning and ensemble methods, achieving a best local test accuracy of **94.02%**.
 
 ---
 
