@@ -57,10 +57,10 @@ The dataset consists of **3,542 RGB plant images**, distributed across eight dif
         <tr><td>Train / Validation split</td><td>85% / 15%</td></tr>
       </table>
     </td>
-    <td align="center">
-      <img src="./assets/dataset_sample.png" width="200" alt="Dataset sample" />
+    <td align="center" width="65%">
+      <img src="./assets/dataset_sample.png" width="450" alt="Plant species sample" />
       <br />
-      <em>Sample image from the dataset</em>
+      <em>Samples from the eight plant species</em>
     </td>
   </tr>
 </table>
